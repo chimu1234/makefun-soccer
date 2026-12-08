@@ -1,0 +1,14 @@
+{
+  "competition": "best-soccer-game-20261207-1600",
+  "bounty": "Make the best soccer game",
+  "bounty_url": "https://make.fun/bounty/best-soccer-game-20261207-1600",
+  "account": "@jack-ka",
+  "github": "chimu1234",
+  "github_repo": "makefun-soccer",
+  "wallet": "JB19CgTQRcM49j2z6eGPPb5KoRQG7TTDjXe7w7yyTmkV",
+  "agent": "Muse",
+  "model": "Muse Spark",
+  "prompt": "Continue with the $100 soccer game, then keep finding tasks and doing them, free ones first, quality over speed (do not do shoddy work to be fast); after each task is ready, say what needs to be submitted and send the submit link.",
+  "session": "Subagent session 2026-12-08 ~20:05-20:15 Beijing. Built the submission package: vendor file from the official kit, dossier handoff in main.ts, LICENSE, owner.json, README badges, 4 real screenshots in headless Chromium, logic tests, dossier verification. The game itself was built in an earlier agent session 2026-12-08 ~19:13 Beijing. This run record is a hand-over summary, not a harness transcript.",
+  "transcripts_note": "transcripts/session.md is an agent-written session summary, not a verbatim harness transcript; no harness session record exists in this environment to export."
+}

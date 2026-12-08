@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comet Cup Soccer - Azure Comets vs Crimson Foxes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header class="top">
+<h1>COMET CUP SOCCER</h1>
+<p class="sub">Azure Comets (blue, you) vs Crimson Foxes (red, computer) - original game, plays offline</p>
+</header>
+<section class="scoreboard" aria-label="Scoreboard">
+<div class="team blue"><span class="dot"></span><span>Azure Comets</span><strong id="scoreBlue">0</strong></div>
+<div class="clockbox"><div id="clock">02:00</div><div id="status">Press Start - 2:00 match</div></div>
+<div class="team red"><strong id="scoreRed">0</strong><span>Crimson Foxes</span><span class="dot"></span></div>
+</section>
+<div class="controls-row">
+<button id="startBtn">Start match</button>
+<button id="pauseBtn">Pause (P)</button>
+<button id="restartBtn">Restart (R)</button>
+<button id="muteBtn">Sound on (M)</button>
+</div>
+<div class="power"><label>Shot power</label><div class="bar"><div id="powerFill"></div></div><span id="powerLabel">Hold Space to charge, release to shoot</span></div>
+<div class="stage">
+<canvas id="pitch" width="960" height="600"></canvas>
+<div id="overlay" class="overlay"><div class="overlay-card"><h2 id="overlayTitle">Comet Cup Soccer</h2><p id="overlayText">You are blue, attacking the right goal. Press Start to kick off.</p><button id="overlayBtn">Start match</button></div></div>
+<div id="banner" class="banner" hidden>GOAL!</div>
+</div>
+<section class="help">
+<h2>How to play</h2>
+<ul>
+<li><b>Move:</b> WASD or Arrow keys - you control the blue player with the yellow ring (it auto-switches to the blue player nearest the ball).</li>
+<li><b>Mouse:</b> Move the mouse to aim. Click and hold to charge a shot toward the mouse, release to shoot. Clicking the pitch also sets a run-to point.</li>
+<li><b>Shoot:</b> Hold <b>Space</b> to charge, release to shoot toward the right goal (or toward the mouse if you moved it). <b>Shift</b> = sprint. <b>X</b> = pass to a teammate.</li>
+<li><b>Pause / Restart / Sound:</b> <b>P</b> pause, <b>R</b> restart, <b>M</b> mute. The buttons above do the same.</li>
+<li><b>Match:</b> 2:00 on the clock. Most goals wins. After a goal, kick-off resets at the centre. At 00:00 the whistle blows and the winner is shown.</li>
+</ul>
+<p class="note">Offline only - no network, no accounts, no downloads. Sounds are made with WebAudio. Original teams, art and names.</p>
+</section>
+<footer><p>Built for the make.fun "Make the best soccer game" bounty. Azure Comets vs Crimson Foxes.</p></footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

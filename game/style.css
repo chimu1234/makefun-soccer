@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1f14; color: #eef7f0; font-family: Arial, Helvetica, sans-serif; }
+.wrap { max-width: 1020px; margin: 0 auto; padding: 16px; }
+.top h1 { margin: 0; font-size: 30px; letter-spacing: 2px; }
+.top .sub { margin: 4px 0 12px; color: #b9d6c2; }
+.scoreboard { display: flex; align-items: center; justify-content: space-between; background: #123524; border: 1px solid #2c5a40; border-radius: 12px; padding: 10px 16px; }
+.team { display: flex; align-items: center; gap: 10px; font-weight: bold; }
+.team strong { font-size: 34px; }
+.team.blue .dot { background: #2f7bff; }
+.team.red .dot { background: #ff4d4d; }
+.dot { width: 16px; height: 16px; border-radius: 50%; display: inline-block; }
+.clockbox { text-align: center; }
+#clock { font-size: 32px; font-weight: bold; font-variant-numeric: tabular-nums; }
+#status { font-size: 13px; color: #b9d6c2; }
+.controls-row { display: flex; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
+button { background: #ffd23f; color: #12210f; border: none; border-radius: 8px; padding: 10px 14px; font-size: 15px; font-weight: bold; cursor: pointer; }
+button:hover { background: #ffe27a; }
+.power { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: 14px; }
+.power .bar { flex: 1; height: 14px; background: #1c3a2a; border-radius: 7px; overflow: hidden; }
+#powerFill { height: 100%; width: 0%; background: linear-gradient(90deg, #ffd23f, #ff7b2f, #ff4d4d); }
+.stage { position: relative; }
+canvas { width: 100%; height: auto; display: block; background: #2e9e4f; border-radius: 12px; border: 3px solid #ffffff; }
+.overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.55); border-radius: 12px; }
+.overlay[hidden] { display: none; }
+.overlay-card { background: #10281a; border: 1px solid #3a7a52; border-radius: 14px; padding: 22px; text-align: center; max-width: 420px; }
+.overlay-card h2 { margin: 0 0 8px; }
+.banner { position: absolute; left: 50%; top: 38%; transform: translate(-50%, -50%); background: #ffd23f; color: #12210f; font-size: 52px; font-weight: bold; padding: 10px 28px; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
+.banner[hidden] { display: none; }
+.help { background: #123524; border: 1px solid #2c5a40; border-radius: 12px; padding: 12px 18px; margin-top: 14px; }
+.help h2 { margin: 6px 0; }
+.help li { margin: 6px 0; line-height: 1.5; }
+.note, footer { color: #b9d6c2; font-size: 13px; }
